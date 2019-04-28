@@ -4,7 +4,7 @@ The difference is just to make a String of your SPARQL query as thus:
  - var SPARQL = `Select ?variable WHERE {
    - ?variable wdt:type wd:variable. }`
 
-Important note: Those are `, not '. (Backticks). This is because JavaScript only does line wrapping for literal String declaration via enclosed ` `, not ' ' or " ".
+Important note: Those are \`, not '. (Backticks). This is because JavaScript only does line wrapping for literal String declaration via enclosed \` \`, not ' ' or " ".
 
 Given that String, we can use it to make our URL to request from wikidata (assuming we have done the same imports as in the earlier tutorial for wikidata-sdk and xmlhttprequest; this is where wdk comes from):
  - var url = wdk.sparqlQuery(SPARQL);
