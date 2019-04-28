@@ -23,4 +23,6 @@ See the tutorial at the top of this page for examples of SPARQL queries you coul
 
 This approach has the same dependencies as the former tutorial: wikidata-sdk and xmlhttprequest (do the same const wdk… stuff)
 
-See test.js file for this being used.
+See test.js file for this being used. You HAVE to have the wdt: and wd: values for the SPARQL queries, there is no literal usage there. For example, wdt:P178 is the 'type' for DEVELOPER, and wd:Q312 is the 'variable' for 'APPLE'. Gotta search those up.
+
+Really, look at the tutorial for SPARQL, cause we can just use that directly and have it be converted to a URL by the method shown in this page.
