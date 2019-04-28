@@ -2,8 +2,7 @@ We can also do queries that are in explicit SPARQL Format (https://www.wikidata.
 
 The difference is just to make a String of your SPARQL query as thus:
  - var SPARQL = `Select ?variable WHERE {
-   - ?variable wdt:type wd:variable.
- - }`
+   - ?variable wdt:type wd:variable. }`
 
 Important note: Those are `, not '. (Backticks). This is because JavaScript only does line wrapping for literal String declaration via enclosed ` `, not ' ' or " ".
 
