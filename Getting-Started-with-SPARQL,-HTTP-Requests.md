@@ -45,6 +45,8 @@ References for further information on this:
  - https://stackoverflow.com/questions/247483/http-get-request-in-javascript	//making an http request
  - https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial		//Formatting wikidata SPARQL query
  - https://github.com/maxlath/wikidata-sdk#wikidata-api		//wikidata-sdk github source with some instruction
+ - https://github.com/maxlath/wikidata-edit        //wikidata-edit GitHub source for editing database via SPARUL
 
 More information on generating URL SPARQL requests is available to narrow the returned results, can also allegedly produce .json files. This comes from the API of the wikidata-sdk GitHub package.
 
+Check wikidata-edit for more info on adding/deleting/editing in the database.
