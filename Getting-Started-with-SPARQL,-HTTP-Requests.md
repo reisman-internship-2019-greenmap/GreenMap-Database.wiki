@@ -1,4 +1,4 @@
-Requires two imports in your project:
+Requires two imports in your project (do this in the root location of your project):
 
  - npm install wikidata-sdk --save
 
